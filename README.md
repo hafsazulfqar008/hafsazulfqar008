@@ -6,9 +6,9 @@
 
 **Turning Search Data Into Visibility, Traffic & Business Growth.**
 
-Available for Freelance Projects & Long-Term Collaborations
+🟢 Available for Freelance Projects & Long-Term Collaborations
 
-[![GitHub](https://img.shields.io/badge/GitHub-hafsazulfqar008-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hafsazulfqar008)
+[![GitHub](https://img.shields.io/badge/GitHub-hafsazulfqar008-1a1a2e?style=for-the-badge&logo=github&logoColor=00e5ff)](https://github.com/hafsazulfqar008)
 
 </div>
 
@@ -16,11 +16,11 @@ Available for Freelance Projects & Long-Term Collaborations
 
 ## About Me
 
-I am an SEO Specialist and WordPress Developer helping businesses grow their online visibility through search-focused strategy, technical optimization and quality content. I work with small businesses, e-commerce stores, bloggers and growing brands across international markets.
+I'm an SEO Specialist and WordPress professional helping businesses grow their online visibility through data-driven search strategies, optimized websites, and search-focused content. I specialize in combining **Technical SEO**, **WordPress & Elementor development**, and **Content Writing** to help small businesses, e-commerce stores, and online brands rank higher and convert better.
 
-- **Location Focus:** Worldwide / International Clients
-- **Languages:** English & Urdu
-- **Education:** BS Botany — University of Okara
+- 🌍 **Market:** Worldwide / International Clients
+- 🗣️ **Languages:** English & Urdu
+- 🎓 **Education:** BS Botany — University of Okara
 
 ---
 
@@ -41,9 +41,6 @@ I am an SEO Specialist and WordPress Developer helping businesses grow their onl
 - Image SEO
 - Blog SEO
 - SEO Content Writing
-- WordPress
-- Elementor
-- Rank Math
 - Website Optimization
 - Digital Marketing
 
@@ -51,22 +48,22 @@ I am an SEO Specialist and WordPress Developer helping businesses grow their onl
 
 ## SEO Services
 
-**Technical SEO**
+### Technical SEO
 - Technical SEO Audits
 - Crawlability Review
 - Indexing Review
 - Website Structure
 - Technical Issue Identification
 
-**On-Page SEO**
+### On-Page SEO
 - Meta Titles
 - Meta Descriptions
-- Headings
+- Heading Optimization
 - Internal Linking
 - Image SEO
 - Content Optimization
 
-**Keyword Research**
+### Keyword Research
 - Keyword Discovery
 - Search Intent
 - Long-Tail Keywords
@@ -74,7 +71,7 @@ I am an SEO Specialist and WordPress Developer helping businesses grow their onl
 - Informational Keywords
 - Competitor Research
 
-**E-commerce SEO**
+### E-commerce SEO
 - Product Page SEO
 - Product Listing Optimization
 - Product Descriptions
@@ -122,17 +119,17 @@ I am an SEO Specialist and WordPress Developer helping businesses grow their onl
 
 <div align="center">
 
-![Google Search Console](https://img.shields.io/badge/Google_Search_Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
-![Google Keyword Planner](https://img.shields.io/badge/Keyword_Planner-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Google Search Console](https://img.shields.io/badge/Search%20Console-1a1a2e?style=for-the-badge&logo=googlesearchconsole&logoColor=00e5ff)
+![Google Analytics](https://img.shields.io/badge/Google%20Analytics-1a1a2e?style=for-the-badge&logo=googleanalytics&logoColor=8a2be2)
+![Google Keyword Planner](https://img.shields.io/badge/Keyword%20Planner-1a1a2e?style=for-the-badge&logo=google&logoColor=00e5ff)
 
-![SEMrush](https://img.shields.io/badge/SEMrush-FF642D?style=for-the-badge&logo=semrush&logoColor=white)
-![Screaming Frog](https://img.shields.io/badge/Screaming_Frog-2E9E4C?style=for-the-badge&logo=frog&logoColor=white)
-![Rank Math](https://img.shields.io/badge/Rank_Math-FA6528?style=for-the-badge&logo=rankmath&logoColor=white)
+![SEMrush](https://img.shields.io/badge/SEMrush-1a1a2e?style=for-the-badge&logo=semrush&logoColor=8a2be2)
+![Screaming Frog](https://img.shields.io/badge/Screaming%20Frog-1a1a2e?style=for-the-badge&logo=frog&logoColor=00e5ff)
+![Rank Math](https://img.shields.io/badge/Rank%20Math-1a1a2e?style=for-the-badge&logo=rankmath&logoColor=8a2be2)
 
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-1a1a2e?style=for-the-badge&logo=canva&logoColor=00e5ff)
+![WordPress](https://img.shields.io/badge/WordPress-1a1a2e?style=for-the-badge&logo=wordpress&logoColor=8a2be2)
+![Elementor](https://img.shields.io/badge/Elementor-1a1a2e?style=for-the-badge&logo=elementor&logoColor=00e5ff)
 
 </div>
 
@@ -168,11 +165,10 @@ Refine the strategy based on data, performance and changing search behavior.
 
 ## Featured Project — BotanyGrowe
 
-**BotanyGrowe** is my personal website project focused on plant and botanical content.
+**BotanyGrowe** is my personal website project focused on plant and botanical content. It reflects my hands-on approach to building, optimizing, and growing a website from the ground up using SEO best practices and structured, search-focused content.
 
-My work on this project includes WordPress setup, on-page and technical SEO, content creation and optimization, website management, search-focused content writing, image SEO and overall website structure improvements. The project reflects my hands-on approach to building and optimizing a website from the ground up using SEO best practices.
+My work on the project includes:
 
-**Project Contributions:**
 - WordPress
 - SEO
 - Content Creation
@@ -182,11 +178,7 @@ My work on this project includes WordPress setup, on-page and technical SEO, con
 - Image SEO
 - Website Structure
 
-<div align="center">
-
-[**View BotanyGrowe →**](https://botanygrowe.com/)
-
-</div>
+**[View BotanyGrowe →](https://botanygrowe.com/)**
 
 ---
 
@@ -230,42 +222,26 @@ My work on this project includes WordPress setup, on-page and technical SEO, con
 
 ---
 
-## GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hafsazulfqar008&show_icons=true&theme=dark&hide_border=true&count_private=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hafsazulfqar008&theme=dark&hide_border=true)
-
-</div>
-
----
-
 ## Let's Work Together
 
-Have a website that needs better visibility, better content or better optimization? Let's work together to build a stronger digital presence.
-
-**Available for Freelance Projects**
+If you're looking for an SEO specialist who understands both the technical and content side of search — along with WordPress and Elementor development — I'd love to help grow your website's visibility and traffic.
 
 ---
 
 ## Contact
 
-**Fiverr:** `[Add Fiverr Link]`
-
-**LinkedIn:** `[Add LinkedIn Link]`
-
-**Email:** `[Add Professional Email]`
-
-**Facebook:** `[Add Facebook Link]`
-
-**GitHub:** [github.com/hafsazulfqar008](https://github.com/hafsazulfqar008)
+- **Fiverr:** [Add Fiverr Link]
+- **LinkedIn:** [Add LinkedIn Link]
+- **Email:** [Add Professional Email]
+- **Facebook:** [Add Facebook Link]
+- **GitHub:** [hafsazulfqar008](https://github.com/hafsazulfqar008)
 
 ---
 
 <div align="center">
 
-**Turning Search Data Into Visibility, Traffic & Business Growth.**
+### "Turning Search Data Into Visibility, Traffic & Business Growth."
+
+**SEO Specialist · WordPress Professional · Content Strategist**
 
 </div>
