@@ -141,13 +141,6 @@ I'm continuously working on strengthening my skills in:
 
 <br/>
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![Hafsa's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hafsazulfqar008&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=A277FF&icon_color=2ea043&text_color=FFFFFF&count_private=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=hafsazulfqar008&theme=dark&hide_border=true&background=0D1117&ring=A277FF&fire=2ea043&currStreakLabelColor=A277FF)
 
 </div>
 
