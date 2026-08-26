@@ -2,26 +2,21 @@
 
 # Hi, I'm Hafsa Zulfqar 👋
 
-### WordPress Developer | SEO Specialist | Web Developer | Content Writer
+<img src="https://img.shields.io/badge/WordPress%20Developer-0B1120?style=for-the-badge&logo=wordpress&logoColor=A78BFA" alt="WordPress Developer"/> <img src="https://img.shields.io/badge/SEO%20Specialist-111827?style=for-the-badge&logo=googlesearchconsole&logoColor=8B5CF6" alt="SEO Specialist"/> <img src="https://img.shields.io/badge/Web%20Developer-0B1120?style=for-the-badge&logo=html5&logoColor=10B981" alt="Web Developer"/> <img src="https://img.shields.io/badge/Content%20Writer-111827?style=for-the-badge&logo=readdotcv&logoColor=A78BFA" alt="Content Writer"/>
 
-I build and optimize WordPress websites, and work on SEO and content to help websites perform better and reach the right audience.
+### **WordPress Developer | SEO Specialist | Web Developer | Content Writer**
 
-<br/>
+I build and optimize WordPress websites, working on SEO, on-page and off-page optimization, and content-driven web projects.
 
-![GitHub](https://img.shields.io/badge/GitHub-hafsazulfqar008-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27&color=6e40c9)
-![WordPress](https://img.shields.io/badge/WordPress-Developer-0d1117?style=for-the-badge&logo=wordpress&logoColor=white&labelColor=1a1b27&color=21262d)
-![SEO](https://img.shields.io/badge/SEO-Specialist-0d1117?style=for-the-badge&logo=googlesearchconsole&logoColor=white&labelColor=1a1b27&color=2ea043)
-![Elementor](https://img.shields.io/badge/Elementor-Page%20Builder-0d1117?style=for-the-badge&logo=elementor&logoColor=white&labelColor=1a1b27&color=6e40c9)
+<img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/> <img src="https://img.shields.io/badge/WordPress-111827?style=for-the-badge&logo=wordpress&logoColor=8B5CF6" alt="WordPress"/> <img src="https://img.shields.io/badge/SEO-0B1120?style=for-the-badge&logo=semrush&logoColor=10B981" alt="SEO"/> <img src="https://img.shields.io/badge/Elementor-111827?style=for-the-badge&logo=elementor&logoColor=A78BFA" alt="Elementor"/>
 
 </div>
 
 <br/>
 
-## 🪶 About Me
+## 🧭 About Me
 
-I'm building my skills and practical experience in **WordPress development, SEO, web development, and content optimization**. I enjoy creating well-structured websites, improving their search visibility, and writing content that is clear and purposeful.
-
-My work is grounded in hands-on practice — from developing WordPress websites with Elementor to optimizing them with Rank Math SEO, and organizing content that is both reader-friendly and search-friendly.
+I'm a WordPress developer and SEO specialist building practical experience in website development, on-page and off-page SEO, technical SEO, and content optimization. I focus on creating clean, functional WordPress websites and improving their structure, performance, and search visibility. I also work on content writing, product listings, and e-commerce website development using tools like Elementor, Rank Math SEO, and the WoodMart theme.
 
 <br/>
 
@@ -29,24 +24,30 @@ My work is grounded in hands-on practice — from developing WordPress websites 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td>
 
-**Development**
-- 🌐 WordPress Website Development
-- 🛒 E-commerce Website Development
-- 🎨 Elementor Website Customization
-- 🧩 Website Structure & Organization
+**🟣 Development**
+- WordPress Website Development
+- Elementor Website Customization
+- E-commerce Website Development
 
 </td>
-<td width="50%" valign="top">
+<td>
 
-**SEO & Content**
-- 🔍 On-Page SEO
-- 🔗 Off-Page SEO & Backlink Building
-- ⚙️ Technical SEO
-- 📈 Website Optimization
-- ✍️ Content & Blog Post Writing
-- 🏷️ Product Listing
+**🟣 SEO**
+- On-Page SEO
+- Off-Page SEO
+- Technical SEO
+- Website Optimization
+
+</td>
+<td>
+
+**🟢 Content**
+- Content Writing
+- Blog Post Creation
+- Product Listing
+- Backlink Building
 
 </td>
 </tr>
@@ -54,62 +55,45 @@ My work is grounded in hands-on practice — from developing WordPress websites 
 
 <br/>
 
-## 🧠 Skills
+## 🛠️ Skills
 
 **WordPress**
 
-![WordPress](https://img.shields.io/badge/WordPress-1a1b27?style=flat-square&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-1a1b27?style=flat-square&logo=elementor&logoColor=white)
-![WoodMart](https://img.shields.io/badge/WoodMart%20Theme-1a1b27?style=flat-square&logo=woocommerce&logoColor=white)
+<img src="https://img.shields.io/badge/WordPress-0B1120?style=for-the-badge&logo=wordpress&logoColor=A78BFA" alt="WordPress"/> <img src="https://img.shields.io/badge/Elementor-111827?style=for-the-badge&logo=elementor&logoColor=8B5CF6" alt="Elementor"/> <img src="https://img.shields.io/badge/WoodMart-0B1120?style=for-the-badge&logo=woocommerce&logoColor=10B981" alt="WoodMart"/>
 
 **SEO**
 
-![On-Page SEO](https://img.shields.io/badge/On--Page%20SEO-1a1b27?style=flat-square&color=2ea043)
-![Off-Page SEO](https://img.shields.io/badge/Off--Page%20SEO-1a1b27?style=flat-square&color=2ea043)
-![Technical SEO](https://img.shields.io/badge/Technical%20SEO-1a1b27?style=flat-square&color=2ea043)
-![Rank Math](https://img.shields.io/badge/Rank%20Math%20SEO-1a1b27?style=flat-square&color=2ea043)
-![SEO Optimization](https://img.shields.io/badge/SEO%20Optimization-1a1b27?style=flat-square&color=2ea043)
+<img src="https://img.shields.io/badge/On--Page%20SEO-111827?style=for-the-badge&logo=googlesearchconsole&logoColor=8B5CF6" alt="On-Page SEO"/> <img src="https://img.shields.io/badge/Off--Page%20SEO-0B1120?style=for-the-badge&logo=googlesearchconsole&logoColor=A78BFA" alt="Off-Page SEO"/> <img src="https://img.shields.io/badge/Technical%20SEO-111827?style=for-the-badge&logo=googlesearchconsole&logoColor=8B5CF6" alt="Technical SEO"/> <img src="https://img.shields.io/badge/Rank%20Math%20SEO-0B1120?style=for-the-badge&logo=rankmath&logoColor=10B981" alt="Rank Math SEO"/>
 
 **Content**
 
-![Content Writing](https://img.shields.io/badge/Content%20Writing-1a1b27?style=flat-square&color=6e40c9)
-![Blog Posts](https://img.shields.io/badge/Blog%20Post%20Writing-1a1b27?style=flat-square&color=6e40c9)
-![Product Listing](https://img.shields.io/badge/Product%20Listing-1a1b27?style=flat-square&color=6e40c9)
+<img src="https://img.shields.io/badge/Content%20Writing-111827?style=for-the-badge&logo=writedotas&logoColor=A78BFA" alt="Content Writing"/> <img src="https://img.shields.io/badge/Blog%20Posts-0B1120?style=for-the-badge&logo=blogger&logoColor=8B5CF6" alt="Blog Posts"/> <img src="https://img.shields.io/badge/Product%20Listing-111827?style=for-the-badge&logo=shopify&logoColor=10B981" alt="Product Listing"/>
 
 **Web Development**
 
-![Website Development](https://img.shields.io/badge/Website%20Development-1a1b27?style=flat-square&color=8957e5)
-![WordPress Customization](https://img.shields.io/badge/WordPress%20Customization-1a1b27?style=flat-square&color=8957e5)
-![E-commerce](https://img.shields.io/badge/E--commerce%20Development-1a1b27?style=flat-square&color=8957e5)
+<img src="https://img.shields.io/badge/Website%20Development-0B1120?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" alt="Website Development"/> <img src="https://img.shields.io/badge/WordPress%20Customization-111827?style=for-the-badge&logo=wordpress&logoColor=8B5CF6" alt="WordPress Customization"/> <img src="https://img.shields.io/badge/E--commerce%20Development-0B1120?style=for-the-badge&logo=woocommerce&logoColor=10B981" alt="E-commerce Development"/>
 
 <br/>
 
-## 🛠️ Tools & Technologies
+## 🧰 Tools & Technologies
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
-![Rank Math](https://img.shields.io/badge/Rank%20Math%20SEO-FA6C8D?style=for-the-badge&logoColor=white)
-![WoodMart](https://img.shields.io/badge/WoodMart-2ea043?style=for-the-badge&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<img src="https://img.shields.io/badge/WordPress-0B1120?style=for-the-badge&logo=wordpress&logoColor=A78BFA" alt="WordPress"/> <img src="https://img.shields.io/badge/Elementor-111827?style=for-the-badge&logo=elementor&logoColor=8B5CF6" alt="Elementor"/> <img src="https://img.shields.io/badge/Rank%20Math%20SEO-0B1120?style=for-the-badge&logo=rankmath&logoColor=10B981" alt="Rank Math SEO"/> <img src="https://img.shields.io/badge/WoodMart-111827?style=for-the-badge&logo=woocommerce&logoColor=047857" alt="WoodMart"/>
+
+<img src="https://img.shields.io/badge/Git-0B1120?style=for-the-badge&logo=git&logoColor=A78BFA" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/> <img src="https://img.shields.io/badge/HTML-0B1120?style=for-the-badge&logo=html5&logoColor=8B5CF6" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-111827?style=for-the-badge&logo=css3&logoColor=10B981" alt="CSS"/>
 
 <br/>
 
-## 🌟 Featured Project
-
-### 🌿 BotanyGrowe
-
-**[https://botanygrowe.com/](https://botanygrowe.com/)**
-
-BotanyGrowe is a plant and gardening-focused website covering gardening tips, plant care, plants, biology, photosynthesis, herbal plants, and natural remedies.
-
-This project reflects my practical work as a WordPress developer and SEO specialist — from building the site structure and customizing the design with Elementor, to organizing content into clear categories and applying SEO-focused optimization with Rank Math to improve visibility and readability.
+## 🌿 Featured Project
 
 <div align="center">
 
-[![View Website](https://img.shields.io/badge/View%20Website-BotanyGrowe-2ea043?style=for-the-badge&logo=googlechrome&logoColor=white)](https://botanygrowe.com/)
+### BotanyGrowe
+
+A plant and gardening-focused website covering gardening tips, plant care, plants, biology, photosynthesis, herbal plants, and natural remedies.
+
+This project reflects my practical work with WordPress website development, content organization, website structure, and SEO-focused optimization — built and structured using WordPress, Elementor, and Rank Math SEO.
+
+[![View Website](https://img.shields.io/badge/View%20Website-047857?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF)](https://botanygrowe.com/)
 
 </div>
 
@@ -120,39 +104,38 @@ This project reflects my practical work as a WordPress developer and SEO special
 <div align="center">
 
 **🌿 BotanyGrowe**
-[https://botanygrowe.com/](https://botanygrowe.com/)
+
+[botanygrowe.com](https://botanygrowe.com/)
 
 </div>
 
 <br/>
 
-## 📚 Current Learning & Growth
+## 📈 Current Learning & Growth
 
-I'm continuously working on strengthening my skills in:
+I'm continuously building my skills in:
 
-- WordPress Development
-- Advanced & Technical SEO
-- On-Page and Off-Page SEO
-- Website Optimization
-- Content Strategy
-- E-commerce Development
-- Git & GitHub
-- Web Development
+<img src="https://img.shields.io/badge/WordPress%20Development-0B1120?style=for-the-badge&logo=wordpress&logoColor=A78BFA" alt="WordPress Development"/> <img src="https://img.shields.io/badge/On--Page%20SEO-111827?style=for-the-badge&logo=googlesearchconsole&logoColor=8B5CF6" alt="On-Page SEO"/> <img src="https://img.shields.io/badge/Technical%20SEO-0B1120?style=for-the-badge&logo=googlesearchconsole&logoColor=A78BFA" alt="Technical SEO"/> <img src="https://img.shields.io/badge/Off--Page%20SEO-111827?style=for-the-badge&logo=googlesearchconsole&logoColor=8B5CF6" alt="Off-Page SEO"/>
+
+<img src="https://img.shields.io/badge/Website%20Optimization-0B1120?style=for-the-badge&logo=speedtest&logoColor=10B981" alt="Website Optimization"/> <img src="https://img.shields.io/badge/Content%20Strategy-111827?style=for-the-badge&logo=readdotcv&logoColor=047857" alt="Content Strategy"/> <img src="https://img.shields.io/badge/E--commerce%20Development-0B1120?style=for-the-badge&logo=woocommerce&logoColor=10B981" alt="E-commerce Development"/> <img src="https://img.shields.io/badge/Git%20%26%20GitHub-111827?style=for-the-badge&logo=github&logoColor=047857" alt="Git & GitHub"/>
 
 <br/>
 
-
-</div>
-
-<br/>
-
-## 🤝 Connect With Me
+## 📬 Connect With Me
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hafsazulfqar008)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([ADD LINKEDIN URL])
-[![Email](https://img.shields.io/badge/Email-6e40c9?style=for-the-badge&logo=gmail&logoColor=white)]([hafsazulfqar008@gnail.com])
+<img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+
+[github.com/hafsazulfqar008](https://github.com/hafsazulfqar008)
+
+<img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=8B5CF6" alt="LinkedIn"/>
+
+[ADD LINKEDIN URL]
+
+<img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email"/>
+
+[ADD EMAIL]
 
 </div>
 
@@ -165,6 +148,7 @@ I'm continuously working on strengthening my skills in:
 ### Thanks for visiting my profile! 🌿
 
 **Hafsa Zulfqar**
+
 *WordPress Developer • SEO Specialist • Web Developer • Content Writer*
 
 </div>
