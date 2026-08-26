@@ -152,7 +152,7 @@ I'm continuously working on strengthening my skills in:
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hafsazulfqar008)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([ADD LINKEDIN URL])
-[![Email](https://img.shields.io/badge/Email-6e40c9?style=for-the-badge&logo=gmail&logoColor=white)]([ADD EMAIL])
+[![Email](https://img.shields.io/badge/Email-6e40c9?style=for-the-badge&logo=gmail&logoColor=white)]([hafsazulfqar008@gnail.com])
 
 </div>
 
